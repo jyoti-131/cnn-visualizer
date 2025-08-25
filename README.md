@@ -28,6 +28,6 @@
  ┣ 📜 app.py                # Main Streamlit application
  ┣ 📜 requirements.txt      # Dependencies
  ┣ 📜 README.md             # Project documentation
- ┣ 📂 models                # Pre-trained or custom CNN models
- ┗ 📂 assets                # Sample images & resources
+ ┣ 📜 cnn_model.py          # Pre-trained or custom CNN models
+ 
 ```
