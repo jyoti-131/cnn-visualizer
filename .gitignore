@@ -1,0 +1,11 @@
+# Ignore Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore Streamlit cache
+.streamlit/
+
+# Ignore OS files
+.DS_Store
